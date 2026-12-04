@@ -1,0 +1,19 @@
+@import '@ionic/angular/css/core.css';
+@import '@ionic/angular/css/normalize.css';
+@import '@ionic/angular/css/structure.css';
+@import '@ionic/angular/css/typography.css';
+@import '@ionic/angular/css/padding.css';
+@import '@ionic/angular/css/flex-utils.css';
+
+:root {
+  --ion-color-primary: #b0346b;
+  --ion-color-primary-rgb: 176, 52, 107;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-shade: #9b2e5e;
+  --ion-color-primary-tint: #b8487a;
+  --ion-color-secondary: #3a6ea5;
+  --ion-color-secondary-rgb: 58, 110, 165;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-shade: #335f8f;
+  --ion-color-secondary-tint: #4e7dae;
+}
